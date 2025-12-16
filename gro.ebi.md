@@ -7,3 +7,4 @@ https://id3.org/RecentChanges
 
 https://barionleg.github.io/gro.ebi/
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1e871e4c-4321-44bc-8fa8-742e025e11a4" />
