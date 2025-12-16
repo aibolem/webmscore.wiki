@@ -1,5 +1,8 @@
 [Welcome to the webmscore wiki!](https://github.com/aibolem/webmscore/wiki/Home/)
 
+https://aibolem.github.io/webmscore/web-example/index.html
+
+
 
 
 https://github.com/aibolem/webmscore/releases/tag/v1.2.1
