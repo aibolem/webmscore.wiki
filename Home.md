@@ -2,7 +2,7 @@
 
 https://aibolem.github.io/webmscore/web-example/index.html
 
-
+C:\Users\B2\Downloads\LibreScore
 
 
 https://github.com/aibolem/webmscore/releases/tag/v1.2.1
@@ -12,8 +12,12 @@ https://github.com/aibolem/webmscore/releases/tag/v1.2.1
 
 lokalt:  E:\Program Files\MuseScore 4\instruments
 
-MusicScore4
+https://github.com/ibanknatoPrad/MuseScore/wiki/Home
+
+[MusicScore4](https://github.com/ibanknatoPrad/MuseScore/wiki/Home)
 
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1a34abca-f21b-45c4-8926-4de04ca51645" />
+https://youtu.be/5uaT96djOes?si=647jBnX7j7m53fpm
 
+[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1a34abca-f21b-45c4-8926-4de04ca51645" />
+](https://www.youtube.com/watch?v=5uaT96djOes)
